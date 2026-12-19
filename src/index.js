@@ -1,1 +1,2 @@
-console.log("Oii");
+let nome = "Mariane Henriques";
+console.log(nome);
